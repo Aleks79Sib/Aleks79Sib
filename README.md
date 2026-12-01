@@ -99,7 +99,14 @@
 | **Веб** | WordPress + MySQL (2 сайта портфолио) |
 
 ### Навыки на проекте
-SSH, Firewall, Docker Compose, резервное копирование, Tunnels, Grafana + Prometheus, troubleshooting
+
+Удаленное подключение по SSH
+Настройка Firewall на серверах (ufw, fail2ban, iptables)
+Развертывание более 14 контейнеров Docker (Dockerfile, Docker Compose)
+Создание backup и архивов(резервное копирование, tar)
+Настройка и запуск Tunnels(cloudflared, NetBird)
+Монитрониг системы (Grafana + Prometheus)
+troubleshooting
 
 ---
 
